@@ -4,6 +4,8 @@
 
 **Druhý život staršího tabletu Blackview Tab 7 Pro jako nástěnného panelu pro Home Assistant.**
 
+![V0.10 CAD preview](images/V10_frame.jpg)
+
 ## Proč to vzniklo?
 
 Doma jsem měl starší tablet a chtěl jsem ho využít jako ovládací panel pro Home Assistant u dveří. Kupovat nový chytrý panel, když už mám funkční tablet, mi moc nedávalo smysl.
@@ -27,33 +29,88 @@ Do volitelné horní lišty přijde 24GHz mmWave radar HLK-LD2410, anténou smě
 
 ## Kterou sadu mám vytisknout?
 
-Vyber si **jednu z 12 kompletních sad**. Každá obsahuje krabici, rám nastojato, horní lištu a pasivní honeycomb krytku. U lišty na magnety jsou navíc dva samostatné kolíky. Už žádné pátrání, co k čemu patří. :D
+Vyber si jednu z 12 sestav. Každá složka obsahuje odpovídající rám nastojato, krabici, horní lištu a pasivní honeycomb krytku (u magnetické lišty navíc dva kolíky). Odkaz pod obrázkem otevře složku příslušné sestavy. STL importuj jako samostatné objekty a rozlož je na potřebný počet podložek. Náhledy jsou ze skutečných STL, nikoliv ze sliceru Bambu Studio.
 
-| Krabice / uchycení | Spoj horní lišty | Horní lišta | Složka sady |
-| --- | --- | --- | --- |
-| M3 mosazné vložky | Čepy | Standard | `01_M3_Brass_Inserts/Tenons/Standard` |
-| M3 mosazné vložky | Čepy | Radar | `01_M3_Brass_Inserts/Tenons/Radar` |
-| M3 mosazné vložky | Magnety + kolíky | Standard | `01_M3_Brass_Inserts/Magnets/Standard` |
-| M3 mosazné vložky | Magnety + kolíky | Radar | `01_M3_Brass_Inserts/Magnets/Radar` |
-| M3 závit v plastu | Čepy | Standard | `02_M3_Plastic_Thread/Tenons/Standard` |
-| M3 závit v plastu | Čepy | Radar | `02_M3_Plastic_Thread/Tenons/Radar` |
-| M3 závit v plastu | Magnety + kolíky | Standard | `02_M3_Plastic_Thread/Magnets/Standard` |
-| M3 závit v plastu | Magnety + kolíky | Radar | `02_M3_Plastic_Thread/Magnets/Radar` |
-| Vruty | Čepy | Standard | `03_Self_Tapping_Screws/Tenons/Standard` |
-| Vruty | Čepy | Radar | `03_Self_Tapping_Screws/Tenons/Radar` |
-| Vruty | Magnety + kolíky | Standard | `03_Self_Tapping_Screws/Magnets/Standard` |
-| Vruty | Magnety + kolíky | Radar | `03_Self_Tapping_Screws/Magnets/Radar` |
+### 01. M3 mosazné vložky / Čepy / Standard
 
-**Příklad:** Pro mosazné vložky, čepy a radar stačí složka `01_M3_Brass_Inserts/Tenons/Radar`. Importuj STL jako samostatné objekty a rozlož je na potřebný počet podložek. Sada není předem připravená tisková podložka.
+![01. M3 mosazné vložky / Čepy / Standard](images/kit_01.jpg)
+
+[Otevřít sadu 01](01_M3_Brass_Inserts/Tenons/Standard/)
+
+### 02. M3 mosazné vložky / Čepy / Radar
+
+![02. M3 mosazné vložky / Čepy / Radar](images/kit_02.jpg)
+
+[Otevřít sadu 02](01_M3_Brass_Inserts/Tenons/Radar/)
+
+### 03. M3 mosazné vložky / Magnety + kolíky / Standard
+
+![03. M3 mosazné vložky / Magnety + kolíky / Standard](images/kit_03.jpg)
+
+[Otevřít sadu 03](01_M3_Brass_Inserts/Magnets/Standard/)
+
+### 04. M3 mosazné vložky / Magnety + kolíky / Radar
+
+![04. M3 mosazné vložky / Magnety + kolíky / Radar](images/kit_04.jpg)
+
+[Otevřít sadu 04](01_M3_Brass_Inserts/Magnets/Radar/)
+
+### 05. M3 závit v plastu / Čepy / Standard
+
+![05. M3 závit v plastu / Čepy / Standard](images/kit_05.jpg)
+
+[Otevřít sadu 05](02_M3_Plastic_Thread/Tenons/Standard/)
+
+### 06. M3 závit v plastu / Čepy / Radar
+
+![06. M3 závit v plastu / Čepy / Radar](images/kit_06.jpg)
+
+[Otevřít sadu 06](02_M3_Plastic_Thread/Tenons/Radar/)
+
+### 07. M3 závit v plastu / Magnety + kolíky / Standard
+
+![07. M3 závit v plastu / Magnety + kolíky / Standard](images/kit_07.jpg)
+
+[Otevřít sadu 07](02_M3_Plastic_Thread/Magnets/Standard/)
+
+### 08. M3 závit v plastu / Magnety + kolíky / Radar
+
+![08. M3 závit v plastu / Magnety + kolíky / Radar](images/kit_08.jpg)
+
+[Otevřít sadu 08](02_M3_Plastic_Thread/Magnets/Radar/)
+
+### 09. Vruty / Čepy / Standard
+
+![09. Vruty / Čepy / Standard](images/kit_09.jpg)
+
+[Otevřít sadu 09](03_Self_Tapping_Screws/Tenons/Standard/)
+
+### 10. Vruty / Čepy / Radar
+
+![10. Vruty / Čepy / Radar](images/kit_10.jpg)
+
+[Otevřít sadu 10](03_Self_Tapping_Screws/Tenons/Radar/)
+
+### 11. Vruty / Magnety + kolíky / Standard
+
+![11. Vruty / Magnety + kolíky / Standard](images/kit_11.jpg)
+
+[Otevřít sadu 11](03_Self_Tapping_Screws/Magnets/Standard/)
+
+### 12. Vruty / Magnety + kolíky / Radar
+
+![12. Vruty / Magnety + kolíky / Radar](images/kit_12.jpg)
+
+[Otevřít sadu 12](03_Self_Tapping_Screws/Magnets/Radar/)
 
 ### Volitelné díly a testy
 
-- `04_Optional_Parts/Flat_Frame_Alternatives`: odpovídající rám naležato místo rámu nastojato, netiskni oba.
-- `04_Optional_Parts/Active_Fan_Cover` nebo `Solid_Cover`: náhrada pasivní krytky. Plná krytka je pro test usazení, ne větrání.
-- `04_Optional_Parts/Accessories`: montážní šablona, držák XIAO a držák teplotního čidla.
-- `05_Test_Prints`: testy magnetů, polodrážky, šroubů, průchodek, horní lišty a vůlí tabletu.
+- [Rámy naležato](04_Optional_Parts/Flat_Frame_Alternatives): pokud chceš tisknout naležato, nahraď rám ze sady odpovídající variantou M3 nebo Self_tap / Tenons nebo Magnets_and_pins. Netiskni obě orientace.
+- [Aktivní krytka s ventilátorem 40 mm](04_Optional_Parts/Active_Fan_Cover) nebo [plná krytka](04_Optional_Parts/Solid_Cover): nahrazuje pasivní krytku ze sady. Plná je pro test usazení, ne větrání.
+- [Příslušenství](04_Optional_Parts/Accessories): montážní šablona, držák XIAO a držák teplotního čidla. Vyber podle toho, jakou elektroniku použiješ.
+- [Testovací výtisky](05_Test_Prints): před tiskem celé sady si ověř magnety, polodrážku, šrouby, průchodky, horní lištu a vůle tabletu.
 
-Servisní krytka je na magnety ve všech sadách. Volba Tenons/Magnets se týká pouze horní lišty. M3 závit v plastu a vruty sdílejí geometrii krabice, ale mají jiné zahloubení hlav v rámu. Opakování STL je záměrné. Geometrie V0.10 zůstala beze změny.
+Servisní krytka je na magnety **ve všech sadách**. Volba Tenons/Magnets se týká pouze horní lišty. M3 závit v plastu a vruty používají stejnou geometrii krabice s pilotními otvory, ale rozdílné zahloubení hlav šroubů v rámu. Opakování STL je záměrné, aby každá sada byla kompletní. Geometrie V0.10 zůstala beze změny.
 
 ## Rozměry a tisk
 
@@ -70,7 +127,7 @@ Servisní krytka je na magnety ve všech sadách. Volba Tenons/Magnets se týká
 
 ### Doporučený materiál krabice
 
-Na prototyp a kontrolu rozměrů stačí PLA. Pro krabici, ve které bude napájecí elektronika, bych ale doporučil samozhášivý (flame-retardant, FR) filament, ideálně s doloženou klasifikací UL 94 V-0 při odpovídající tloušťce a podmínkách tisku. Obyčejné PLA bych pro tento účel nepoužíval. Samotná klasifikace materiálu ovšem neznamená, že je vytištěná krabice certifikovaná nebo vhodná pro trvalou instalaci ve zdi.
+Na zkoušku rozměrů stačí PLA. Pro krabici s napájecí elektronikou doporučuju samozhášivý filament s doloženou klasifikací UL 94 V-0 při odpovídající tloušťce a podmínkách tisku. Tato klasifikace neznamená certifikaci vytištěné krabice ani vhodnost pro trvalou instalaci ve zdi.
 
 Nejdřív vytiskni testy magnetů, polodrážky a uložení tabletu. Pro prototyp bych zkusil trysku 0,4 mm, vrstvu 0,2 mm a pět perimetrů. Ve sliceru zkontroluj podpory a stabilitu. STL jsou jednotlivé tiskové díly, ne sestava ve společných souřadnicích.
 
@@ -79,8 +136,6 @@ Rám a servisní krytku používej společně z V0.10. Krabice je geometricky sh
 ## Stav projektu
 
 Starší verzi rámu jsem už vytiskl a vyzkoušel s tabletem. Ve V0.10 jsem upravil výlisky v rozích, ostré hrany a konturu polodrážky. Celou poslední sestavu, skutečné tolerance, držení magnetů, pevnost, chlazení a podpory ještě musím ověřit v praxi. Pokud to někdo zkusí, budu rád za fotky a připomínky.
-
-**Stav nahrávání:** Balíček 12 kompletních sad je připravený. STL a náhled zatím nejsou v repozitáři; výše uvedené cesty odpovídají připravenému ZIPu.
 
 **Bezpečnost:** Tištěná krabice je experimentální prototyp pro nízké napětí, nikoliv certifikovaná elektroinstalační krabice. Nepoužívej ji pro síťové napětí, trvalou instalaci ve zdi ani uzavřené Li-ion články. Před servisem odpoj napájení.
 

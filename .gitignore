@@ -11,3 +11,10 @@
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# Local archives and design files
+*.zip
+*.scad
+*.f3z
+*.FCStd1
+*.blend

@@ -4,6 +4,8 @@
 
 **Giving an old Blackview Tab 7 Pro a second life as a Home Assistant wall panel.**
 
+![V0.10 CAD preview](images/V10_frame.jpg)
+
 ## Why I made this
 
 I had an older tablet lying around and wanted a Home Assistant dashboard by the door. Buying a new smart home panel when I already had a perfectly usable tablet didn't make much sense.
@@ -27,33 +29,88 @@ The optional radar top bar houses an HLK-LD2410 24 GHz mmWave presence sensor, w
 
 ## Which kit do I print?
 
-Pick **one of the 12 complete kits**. Each contains a wall box, upright frame, top bar and passive honeycomb service cover. The magnet-and-pin top bars also include two separate locating pins. No need to hunt for compatible parts. :D
+Choose one of the 12 kits below. Each folder contains a matching upright frame, wall box, top bar and passive honeycomb cover (plus two locating pins for magnetic top bars). Click the link below a preview to open the corresponding kit folder. Import the STLs as separate objects and arrange them across print plates as needed. These are renders of the actual STL files, not Bambu Studio slicer screenshots.
 
-| Wall box / mounting | Top-bar joint | Top-bar version | Kit folder |
-| --- | --- | --- | --- |
-| M3 brass inserts | Tenons | Standard | `01_M3_Brass_Inserts/Tenons/Standard` |
-| M3 brass inserts | Tenons | Radar | `01_M3_Brass_Inserts/Tenons/Radar` |
-| M3 brass inserts | Magnets + pins | Standard | `01_M3_Brass_Inserts/Magnets/Standard` |
-| M3 brass inserts | Magnets + pins | Radar | `01_M3_Brass_Inserts/Magnets/Radar` |
-| M3 tapped plastic | Tenons | Standard | `02_M3_Plastic_Thread/Tenons/Standard` |
-| M3 tapped plastic | Tenons | Radar | `02_M3_Plastic_Thread/Tenons/Radar` |
-| M3 tapped plastic | Magnets + pins | Standard | `02_M3_Plastic_Thread/Magnets/Standard` |
-| M3 tapped plastic | Magnets + pins | Radar | `02_M3_Plastic_Thread/Magnets/Radar` |
-| Self-tapping screws | Tenons | Standard | `03_Self_Tapping_Screws/Tenons/Standard` |
-| Self-tapping screws | Tenons | Radar | `03_Self_Tapping_Screws/Tenons/Radar` |
-| Self-tapping screws | Magnets + pins | Standard | `03_Self_Tapping_Screws/Magnets/Standard` |
-| Self-tapping screws | Magnets + pins | Radar | `03_Self_Tapping_Screws/Magnets/Radar` |
+### 01. M3 brass inserts / Tenons / Standard
 
-**Example:** For brass inserts, tenons and the radar, use `01_M3_Brass_Inserts/Tenons/Radar`. Import STL files as separate objects and arrange them on as many plates as necessary. A kit is not a pre-sliced print plate.
+![01. M3 brass inserts / Tenons / Standard](images/kit_01.jpg)
+
+[Open kit 01](01_M3_Brass_Inserts/Tenons/Standard/)
+
+### 02. M3 brass inserts / Tenons / Radar
+
+![02. M3 brass inserts / Tenons / Radar](images/kit_02.jpg)
+
+[Open kit 02](01_M3_Brass_Inserts/Tenons/Radar/)
+
+### 03. M3 brass inserts / Magnets + pins / Standard
+
+![03. M3 brass inserts / Magnets + pins / Standard](images/kit_03.jpg)
+
+[Open kit 03](01_M3_Brass_Inserts/Magnets/Standard/)
+
+### 04. M3 brass inserts / Magnets + pins / Radar
+
+![04. M3 brass inserts / Magnets + pins / Radar](images/kit_04.jpg)
+
+[Open kit 04](01_M3_Brass_Inserts/Magnets/Radar/)
+
+### 05. M3 tapped plastic / Tenons / Standard
+
+![05. M3 tapped plastic / Tenons / Standard](images/kit_05.jpg)
+
+[Open kit 05](02_M3_Plastic_Thread/Tenons/Standard/)
+
+### 06. M3 tapped plastic / Tenons / Radar
+
+![06. M3 tapped plastic / Tenons / Radar](images/kit_06.jpg)
+
+[Open kit 06](02_M3_Plastic_Thread/Tenons/Radar/)
+
+### 07. M3 tapped plastic / Magnets + pins / Standard
+
+![07. M3 tapped plastic / Magnets + pins / Standard](images/kit_07.jpg)
+
+[Open kit 07](02_M3_Plastic_Thread/Magnets/Standard/)
+
+### 08. M3 tapped plastic / Magnets + pins / Radar
+
+![08. M3 tapped plastic / Magnets + pins / Radar](images/kit_08.jpg)
+
+[Open kit 08](02_M3_Plastic_Thread/Magnets/Radar/)
+
+### 09. Self-tapping screws / Tenons / Standard
+
+![09. Self-tapping screws / Tenons / Standard](images/kit_09.jpg)
+
+[Open kit 09](03_Self_Tapping_Screws/Tenons/Standard/)
+
+### 10. Self-tapping screws / Tenons / Radar
+
+![10. Self-tapping screws / Tenons / Radar](images/kit_10.jpg)
+
+[Open kit 10](03_Self_Tapping_Screws/Tenons/Radar/)
+
+### 11. Self-tapping screws / Magnets + pins / Standard
+
+![11. Self-tapping screws / Magnets + pins / Standard](images/kit_11.jpg)
+
+[Open kit 11](03_Self_Tapping_Screws/Magnets/Standard/)
+
+### 12. Self-tapping screws / Magnets + pins / Radar
+
+![12. Self-tapping screws / Magnets + pins / Radar](images/kit_12.jpg)
+
+[Open kit 12](03_Self_Tapping_Screws/Magnets/Radar/)
 
 ### Optional parts and tests
 
-- `04_Optional_Parts/Flat_Frame_Alternatives`: replace the upright frame with the matching flat frame; do not print both.
-- `04_Optional_Parts/Active_Fan_Cover` or `Solid_Cover`: replace the passive cover. The solid cover is for fit testing, not ventilation.
-- `04_Optional_Parts/Accessories`: mounting template, XIAO holder and temperature sensor holder.
-- `05_Test_Prints`: check magnets, service-cover fit, screws, knockouts, top-bar joints and tablet clearances.
+- [Flat frame alternatives](04_Optional_Parts/Flat_Frame_Alternatives): replace the upright frame with the matching M3 or Self_tap / Tenons or Magnets_and_pins flat frame if you prefer. Do not print both orientations.
+- [Active 40 mm fan cover](04_Optional_Parts/Active_Fan_Cover) or [solid cover](04_Optional_Parts/Solid_Cover): replace the included passive cover; the solid cover is for fit testing, not ventilation.
+- [Accessories](04_Optional_Parts/Accessories): mounting template, XIAO holder and temperature sensor holder. Pick the holders needed for your electronics.
+- [Test prints](05_Test_Prints): check magnets, service-cover fit, screws, knockouts, top-bar joints and tablet clearances before printing the full kit.
 
-The service cover uses magnets in every kit. Tenons/Magnets refers only to the top bar. M3 tapped plastic and self-tapping screws share the box geometry but have different screw-head seats in the frame. Repeated STL files are intentional. V0.10 geometry is unchanged.
+The service cover is magnetic in **every** kit. The Tenons/Magnets choice refers only to the top bar. M3 tapped plastic and self-tapping screws share the same pilot-hole box geometry but use different frame screw-head seats. Repeated STL files are intentional so each kit is self-contained. All models are unchanged from V0.10.
 
 ## Hardware and printing
 
@@ -70,7 +127,7 @@ The service cover uses magnets in every kit. Tenons/Magnets refers only to the t
 
 ### Recommended wall box material
 
-PLA is fine for a fit-test prototype, but for a box housing power electronics I'd recommend a flame-retardant (FR) filament, preferably with a documented UL 94 V-0 rating at the relevant thickness and print conditions. I wouldn't use ordinary PLA for that purpose. A material rating alone does not make the printed enclosure certified or suitable for permanent in-wall installation.
+PLA is fine for a fit-test prototype, but for a box housing power electronics I recommend a flame-retardant filament with a documented UL 94 V-0 classification at the relevant thickness and print conditions. This does not certify the printed enclosure or make it suitable for permanent in-wall installation.
 
 Start with the fit tests, especially the magnets, service-cover joint and tablet clearances. Try 0.4 mm nozzle, 0.2 mm layers and five perimeters for the prototype. Check supports and bed adhesion in the slicer; upright and flat versions are alternatives. The STL files are separate print parts, not an assembly in shared coordinates.
 
@@ -79,8 +136,6 @@ Use the V0.10 frame and service cover together. The V0.8/V0.9 box geometry is un
 ## Work in progress
 
 An earlier frame has been printed and tested with my tablet. V0.10 fixes corner artifacts, sharp edges and the service-cover contour. The latest full assembly, magnet retention, print fit, mechanical strength, cooling and support strategy still need real-world testing. Feedback and photos are welcome.
-
-**Upload status:** The 12-kit archive is prepared. STL files and the preview have not yet been uploaded; the folder paths above refer to the prepared ZIP.
 
 **Safety:** The printed box is an experimental low-voltage enclosure, not a certified electrical installation box. Do not use it for mains voltage, permanent in-wall installation or enclosed lithium-ion batteries. Disconnect power before servicing.
 
