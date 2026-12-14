@@ -25,20 +25,35 @@ The optional radar top bar houses an HLK-LD2410 24 GHz mmWave presence sensor, w
 - Recessed box: 80 × 149 × 90 mm, or 83 × 152 × 90 mm including ribs.
 - Current design: **V0.10 Alpha**.
 
-## Which parts do I print?
+## Which kit do I print?
 
-Pick one option from each row. You don't need to print everything. The prepared public package has 21 production/accessory STLs (including alternative print orientations) and 21 test STLs. Shared parts are included once, not repeated in each configuration.
+Pick **one of the 12 complete kits**. Each contains a wall box, upright frame, top bar and passive honeycomb service cover. The magnet-and-pin top bars also include two separate locating pins. No need to hunt for compatible parts. :D
 
-| Folder | Options |
-| --- | --- |
-| `STL/01_Wall_box` | M3 brass heat-set inserts, or a shared pilot-hole box for M3 tapped plastic / self-tapping screws |
-| `STL/02_Frame` | M3 low-head screws or countersunk self-tapping screws; choose the matching top-bar joint and either upright or flat orientation |
-| `STL/03_Top_bar` | Printed tenons or magnets + two locating pins; each has a Standard and Radar version |
-| `STL/04_Service_cover` | Passive honeycomb, active 40 mm fan or solid (fit testing; no ventilation) |
-| `STL/05_Accessories` | Mounting template, XIAO holder and temperature sensor holder |
-| `tests` | Magnet pockets, service-cover fit, screws, knockouts, top-bar joints and tablet clearances |
+| Wall box / mounting | Top-bar joint | Top-bar version | Kit folder |
+| --- | --- | --- | --- |
+| M3 brass inserts | Tenons | Standard | `01_M3_Brass_Inserts/Tenons/Standard` |
+| M3 brass inserts | Tenons | Radar | `01_M3_Brass_Inserts/Tenons/Radar` |
+| M3 brass inserts | Magnets + pins | Standard | `01_M3_Brass_Inserts/Magnets/Standard` |
+| M3 brass inserts | Magnets + pins | Radar | `01_M3_Brass_Inserts/Magnets/Radar` |
+| M3 tapped plastic | Tenons | Standard | `02_M3_Plastic_Thread/Tenons/Standard` |
+| M3 tapped plastic | Tenons | Radar | `02_M3_Plastic_Thread/Tenons/Radar` |
+| M3 tapped plastic | Magnets + pins | Standard | `02_M3_Plastic_Thread/Magnets/Standard` |
+| M3 tapped plastic | Magnets + pins | Radar | `02_M3_Plastic_Thread/Magnets/Radar` |
+| Self-tapping screws | Tenons | Standard | `03_Self_Tapping_Screws/Tenons/Standard` |
+| Self-tapping screws | Tenons | Radar | `03_Self_Tapping_Screws/Tenons/Radar` |
+| Self-tapping screws | Magnets + pins | Standard | `03_Self_Tapping_Screws/Magnets/Standard` |
+| Self-tapping screws | Magnets + pins | Radar | `03_Self_Tapping_Screws/Magnets/Radar` |
 
-**Example:** For M3 brass inserts, a tenon top bar and passive cooling, choose the brass-insert box, an M3/Tenons frame, a Tenons/Standard (or Radar) top bar and the Passive_honeycomb service cover. Use either Upright or Flat, not both. The service cover uses magnets even with a tenon top bar.
+**Example:** For brass inserts, tenons and the radar, use `01_M3_Brass_Inserts/Tenons/Radar`. Import STL files as separate objects and arrange them on as many plates as necessary. A kit is not a pre-sliced print plate.
+
+### Optional parts and tests
+
+- `04_Optional_Parts/Flat_Frame_Alternatives`: replace the upright frame with the matching flat frame; do not print both.
+- `04_Optional_Parts/Active_Fan_Cover` or `Solid_Cover`: replace the passive cover. The solid cover is for fit testing, not ventilation.
+- `04_Optional_Parts/Accessories`: mounting template, XIAO holder and temperature sensor holder.
+- `05_Test_Prints`: check magnets, service-cover fit, screws, knockouts, top-bar joints and tablet clearances.
+
+The service cover uses magnets in every kit. Tenons/Magnets refers only to the top bar. M3 tapped plastic and self-tapping screws share the box geometry but have different screw-head seats in the frame. Repeated STL files are intentional. V0.10 geometry is unchanged.
 
 ## Hardware and printing
 
@@ -61,7 +76,7 @@ Use the V0.10 frame and service cover together. The V0.8/V0.9 box geometry is un
 
 An earlier frame has been printed and tested with my tablet. V0.10 fixes corner artifacts, sharp edges and the service-cover contour. The latest full assembly, magnet retention, print fit, mechanical strength, cooling and support strategy still need real-world testing. Feedback and photos are welcome.
 
-**Upload status:** Documentation is online. The cleaned STL package is prepared separately; binary models and preview still need to be uploaded to this repository.
+**Upload status:** The 12-kit archive is prepared. STL files and the preview have not yet been uploaded; the folder paths above refer to the prepared ZIP.
 
 **Safety:** The printed box is an experimental low-voltage enclosure, not a certified electrical installation box. Do not use it for mains voltage, permanent in-wall installation or enclosed lithium-ion batteries. Disconnect power before servicing.
 
