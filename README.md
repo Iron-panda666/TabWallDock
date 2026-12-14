@@ -31,9 +31,11 @@ The optional radar top bar houses an HLK-LD2410 24 GHz mmWave presence sensor, w
 
 ## Which kit do I print?
 
-Choose one of the 12 kits below. Each folder contains a matching upright frame, wall box, top bar and passive honeycomb cover (plus two locating pins for magnetic top bars). Click the link below a preview to open the corresponding kit folder. Import the STLs as separate objects and arrange them across print plates as needed. These are renders of the actual STL files, not Bambu Studio slicer screenshots.
+Choose one of the 12 kits below. Each folder contains a matching frame oriented for flat printing, wall box, top bar and passive honeycomb cover (plus two locating pins for magnetic top bars). Click the link below a preview to open the corresponding kit folder. Import the STLs as separate objects and arrange them across print plates as needed. These are renders of the actual STL files, not Bambu Studio slicer screenshots.
 
-I printed the frame **upright with supports**. That’s how it’s oriented in all 12 kits. If you’d rather **print it flat**, swap the frame in your kit for the [matching flat version](04_Optional_Parts/Flat_Frame_Alternatives). I designed the other parts with flat printing in mind.
+**I’d print the frame flat with supports.** It’s already lying flat in all 12 kits. Enable supports in your slicer and gently pop them out once the print has cooled. If they put up a fight, take them out in smaller pieces.
+
+I printed my frame upright with supports. Printing it flat is what I’d try next. I designed the other parts with flat printing in mind.
 
 ### 01. M3 brass inserts / Tenons / Standard
 
@@ -109,7 +111,7 @@ I printed the frame **upright with supports**. That’s how it’s oriented in a
 
 ### Optional parts and tests
 
-- [Flat frame alternatives](04_Optional_Parts/Flat_Frame_Alternatives): replace the upright frame with the matching M3 or Self_tap / Tenons or Magnets_and_pins flat frame if you prefer. Do not print both orientations.
+- [Upright frames](04_Optional_Parts/Upright_Frame_Alternatives) – to print it the way I did, swap the kit frame for the upright version with the same mounting holes and top bar joint. You only need one frame.
 - [Active 40 mm fan cover](04_Optional_Parts/Active_Fan_Cover) or [solid cover](04_Optional_Parts/Solid_Cover): replace the included passive cover; the solid cover is for fit testing, not ventilation.
 - [Accessories](04_Optional_Parts/Accessories): mounting template, XIAO holder and temperature sensor holder. Pick the holders needed for your electronics.
 - [Test prints](05_Test_Prints): check magnets, service-cover fit, screws, knockouts, top-bar joints and tablet clearances before printing the full kit.
@@ -145,8 +147,8 @@ I tested an earlier frame with my tablet. For V0.10 I rounded the sharp edges, c
 
 ## License
 
-TabWallDock by Tomket / Iron-panda666, 2026. The published STL models and original documentation are licensed under [CC BY-NC 4.0](LICENSE). Credit the author, link the license and indicate changes. Commercial use requires separate permission. Third-party names identify compatible equipment; no affiliation is implied.
+The published STL models and original documentation are licensed under [CC BY-NC 4.0](LICENSE). Credit the author, link the license and indicate changes. Commercial use requires separate permission. Third-party names identify compatible equipment; no affiliation is implied.
 
 ---
 
-Created by **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý**
+Created by **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý** · 2026

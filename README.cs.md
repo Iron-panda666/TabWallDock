@@ -31,9 +31,11 @@ Do volitelné horní lišty přijde 24GHz mmWave radar HLK-LD2410, anténou smě
 
 ## Kterou sadu mám vytisknout?
 
-Vyber si jednu z 12 sestav. Každá složka obsahuje odpovídající rám nastojato, krabici, horní lištu a pasivní honeycomb krytku (u magnetické lišty navíc dva kolíky). Odkaz pod obrázkem otevře složku příslušné sestavy. STL importuj jako samostatné objekty a rozlož je na potřebný počet podložek. Náhledy jsou ze skutečných STL, nikoliv ze sliceru Bambu Studio.
+Vyber si jednu z 12 sestav. Každá složka obsahuje odpovídající rám naležato, krabici, horní lištu a pasivní honeycomb krytku (u magnetické lišty navíc dva kolíky). Odkaz pod obrázkem otevře složku příslušné sestavy. STL importuj jako samostatné objekty a rozlož je na potřebný počet podložek. Náhledy jsou ze skutečných STL, nikoliv ze sliceru Bambu Studio.
 
-Rám jsem tiskl **na výšku s podporami**. Právě tuhle orientaci najdeš ve všech 12 sadách. Pokud ho chceš tisknout **naležato**, stačí rám ze sady vyměnit za [odpovídající variantu naležato](04_Optional_Parts/Flat_Frame_Alternatives). U ostatních dílů jsem s tiskem naležato počítal už při návrhu.
+**Rám bych teď tiskl naležato s podporami.** Ve všech 12 sadách už je takhle otočený. Podpory zapni ve sliceru a po vychladnutí výtisku je opatrně vyloupni. Když se jim nechce ven, vezmi je po menších kouscích.
+
+Já jsem rám tiskl na výšku s podporami. Tisk rámu naležato je zatím moje doporučení pro další pokus. U ostatních dílů jsem s tiskem naležato počítal už při návrhu.
 
 ### 01. M3 mosazné vložky / Čepy / Standard
 
@@ -109,7 +111,7 @@ Rám jsem tiskl **na výšku s podporami**. Právě tuhle orientaci najdeš ve v
 
 ### Volitelné díly a testy
 
-- [Rámy naležato](04_Optional_Parts/Flat_Frame_Alternatives): pokud chceš tisknout naležato, nahraď rám ze sady odpovídající variantou M3 nebo Self_tap / Tenons nebo Magnets_and_pins. Netiskni obě orientace.
+- [Rámy na výšku](04_Optional_Parts/Upright_Frame_Alternatives) – pokud chceš tisknout jako já, vyměň rám ze sady za variantu se stejným uchycením a spojem horní lišty. Stačí vytisknout jeden rám.
 - [Aktivní krytka s ventilátorem 40 mm](04_Optional_Parts/Active_Fan_Cover) nebo [plná krytka](04_Optional_Parts/Solid_Cover): nahrazuje pasivní krytku ze sady. Plná je pro test usazení, ne větrání.
 - [Příslušenství](04_Optional_Parts/Accessories): montážní šablona, držák XIAO a držák teplotního čidla. Vyber podle toho, jakou elektroniku použiješ.
 - [Testovací výtisky](05_Test_Prints): před tiskem celé sady si ověř magnety, polodrážku, šrouby, průchodky, horní lištu a vůle tabletu.
@@ -145,8 +147,8 @@ Starší verzi rámu jsem vyzkoušel s tabletem. Ve V0.10 jsem zaoblil ostré hr
 
 ## Licence
 
-TabWallDock by Tomket / Iron-panda666, 2026. Zveřejněné STL a vlastní dokumentace jsou pod licencí [CC BY-NC 4.0](LICENSE). Při sdílení uveď autora, odkaz na licenci a případné změny. Komerční využití vyžaduje samostatný souhlas autora. Názvy výrobců uvádím pouze kvůli kompatibilitě.
+Zveřejněné STL a vlastní dokumentace jsou pod licencí [CC BY-NC 4.0](LICENSE). Při sdílení uveď autora, odkaz na licenci a případné změny. Komerční využití vyžaduje samostatný souhlas autora. Názvy výrobců uvádím pouze kvůli kompatibilitě.
 
 ---
 
-Vytvořil **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý**
+Vytvořil **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý** · 2026
