@@ -4,7 +4,9 @@
 
 **Giving an old Blackview Tab 7 Pro a second life as a Home Assistant wall panel.**
 
-![V0.10 CAD preview](images/V10_frame.jpg)
+![V0.10 frame, service opening and speaker cutouts](images/V10_frame.png)
+
+*V0.10 STL render. I’ve printed both the frame and the wall box. Handling the print is how I noticed the sharp edges.*
 
 ## Why I made this
 
@@ -137,7 +139,7 @@ Use the V0.10 frame and service cover together. The V0.8/V0.9 box geometry is un
 
 ## Work in progress
 
-An earlier frame has been printed and tested with my tablet. V0.10 fixes corner artifacts, sharp edges and the service-cover contour. The latest full assembly, magnet retention, print fit, mechanical strength, cooling and support strategy still need real-world testing. Feedback and photos are welcome.
+I tested an earlier frame with my tablet. For V0.10 I rounded the sharp edges, cleaned up the corners and revised the service-cover contour. The latest full assembly, magnet retention, print fit, mechanical strength, cooling and support strategy still need real-world testing. Feedback and photos are welcome.
 
 **Safety:** The printed box is an experimental low-voltage enclosure, not a certified electrical installation box. Do not use it for mains voltage, permanent in-wall installation or enclosed lithium-ion batteries. Disconnect power before servicing.
 

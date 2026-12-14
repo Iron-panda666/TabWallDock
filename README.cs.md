@@ -4,7 +4,9 @@
 
 **Druhý život staršího tabletu Blackview Tab 7 Pro jako nástěnného panelu pro Home Assistant.**
 
-![V0.10 CAD preview](images/V10_frame.jpg)
+![Rám V0.10, servisní otvor a výřezy reproduktorů](images/V10_frame.png)
+
+*Náhled STL verze V0.10. Rám i krabici do zdi jsem už vytiskl. Na ostré hrany jsem přišel právě díky výtisku.*
 
 ## Proč to vzniklo?
 
@@ -137,7 +139,7 @@ Rám a servisní krytku používej společně z V0.10. Krabice je geometricky sh
 
 ## Stav projektu
 
-Starší verzi rámu jsem už vytiskl a vyzkoušel s tabletem. Ve V0.10 jsem upravil výlisky v rozích, ostré hrany a konturu polodrážky. Celou poslední sestavu, skutečné tolerance, držení magnetů, pevnost, chlazení a podpory ještě musím ověřit v praxi. Pokud to někdo zkusí, budu rád za fotky a připomínky.
+Starší verzi rámu jsem vyzkoušel s tabletem. Ve V0.10 jsem zaoblil ostré hrany, upravil rohy a změnil tvar polodrážky. Celou poslední sestavu, skutečné tolerance, držení magnetů, pevnost, chlazení a podpory ještě musím ověřit v praxi. Pokud to někdo zkusí, budu rád za fotky a připomínky.
 
 **Bezpečnost:** Tištěná krabice je experimentální prototyp pro nízké napětí, nikoliv certifikovaná elektroinstalační krabice. Nepoužívej ji pro síťové napětí, trvalou instalaci ve zdi ani uzavřené Li-ion články. Před servisem odpoj napájení.
 
