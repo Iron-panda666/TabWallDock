@@ -1,5 +1,11 @@
 # Changelog
 
+## V0.10 Alpha — complete kit packaging
+
+- Prepared 12 self-contained print kits with upright frames and passive covers; magnet/pin kits include two pins.
+- Flat frame alternatives, alternative covers, accessories and tests are separate. Repeated STLs are intentional; no model geometry changes.
+- Binary STL upload is pending.
+
 ## V0.10 Alpha — 2026-12-12
 
 - Unified tangent U-shaped front lip and corrected overlapping corner artifacts.
