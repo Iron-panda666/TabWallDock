@@ -1,0 +1,13 @@
+# Private design sources
+*.step
+*.stp
+*.STEP
+*.STP
+*.FCStd
+*.f3d
+*.py
+/cad/
+/private/
+__pycache__/
+.DS_Store
+Thumbs.db
