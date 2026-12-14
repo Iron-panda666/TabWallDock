@@ -68,6 +68,10 @@ Servisní krytka je na magnety ve všech sadách. Volba Tenons/Magnets se týká
 | Větrání | Honeycomb 12 mm, přepážky 1,2 mm, 2× 35 × 3 mm přívod a 2× 30 × 3 mm odvod; bez filtru |
 | Ventilátor | 40 × 40 mm, rozteč otvorů 32 × 32 mm |
 
+### Doporučený materiál krabice
+
+Na prototyp a kontrolu rozměrů stačí PLA. Pro krabici, ve které bude napájecí elektronika, bych ale doporučil samozhášivý (flame-retardant, FR) filament, ideálně s doloženou klasifikací UL 94 V-0 při odpovídající tloušťce a podmínkách tisku. Obyčejné PLA bych pro tento účel nepoužíval. Samotná klasifikace materiálu ovšem neznamená, že je vytištěná krabice certifikovaná nebo vhodná pro trvalou instalaci ve zdi.
+
 Nejdřív vytiskni testy magnetů, polodrážky a uložení tabletu. Pro prototyp bych zkusil trysku 0,4 mm, vrstvu 0,2 mm a pět perimetrů. Ve sliceru zkontroluj podpory a stabilitu. STL jsou jednotlivé tiskové díly, ne sestava ve společných souřadnicích.
 
 Rám a servisní krytku používej společně z V0.10. Krabice je geometricky shodná s V0.8/V0.9. Starší revize jsou popsané v [historii změn](CHANGELOG.md), aby se ti nemotaly mezi aktuálními STL. Zdrojové CAD soubory ani STEP zatím nezveřejňuju.
