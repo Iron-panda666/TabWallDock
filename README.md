@@ -146,3 +146,7 @@ I tested an earlier frame with my tablet. For V0.10 I rounded the sharp edges, c
 ## License
 
 TabWallDock by Tomket / Iron-panda666, 2026. The published STL models and original documentation are licensed under [CC BY-NC 4.0](LICENSE). Credit the author, link the license and indicate changes. Commercial use requires separate permission. Third-party names identify compatible equipment; no affiliation is implied.
+
+---
+
+Created by **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý**

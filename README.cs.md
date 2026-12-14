@@ -146,3 +146,7 @@ Starší verzi rámu jsem vyzkoušel s tabletem. Ve V0.10 jsem zaoblil ostré hr
 ## Licence
 
 TabWallDock by Tomket / Iron-panda666, 2026. Zveřejněné STL a vlastní dokumentace jsou pod licencí [CC BY-NC 4.0](LICENSE). Při sdílení uveď autora, odkaz na licenci a případné změny. Komerční využití vyžaduje samostatný souhlas autora. Názvy výrobců uvádím pouze kvůli kompatibilitě.
+
+---
+
+Vytvořil **[Iron-panda666](https://github.com/Iron-panda666) aka Tomket aka Jiří Veselý**
