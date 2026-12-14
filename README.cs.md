@@ -1,0 +1,70 @@
+# TabWallDock
+
+[English](README.md) · [Historie verzí](CHANGELOG.md)
+
+**Druhý život staršího tabletu Blackview Tab 7 Pro jako nástěnného panelu pro Home Assistant.**
+
+## Proč to vzniklo?
+
+Doma jsem měl starší tablet a chtěl jsem ho využít jako ovládací panel pro Home Assistant u dveří. Kupovat nový chytrý panel, když už mám funkční tablet, mi moc nedávalo smysl.
+
+Původně to měl být jednoduchý držák, přivést k němu napájení a hotovo. O několik verzí později mám vlastní krabici do zdi, magnetickou servisní krytku, odnímatelné horní lišty a dokonce variantu s radarem. Takže klasický projekt na jedno odpoledne. :D
+
+Tablet se zasouvá shora. Po jeho vyndání můžu sundat magnetickou krytku a dostat se k elektronice, aniž bych musel odšroubovat celý držák. Těch šest šroubů drží wallmount na krabici, ne krytku.
+
+## Proč je krabice hluboká 90 mm?
+
+Chci k tabletu přivést jen jeden UTP kabel a napájet ho pomocí PoE to USB-C splitteru (5 V, až 3 A). V krabici bude splitter, Seeed XIAO ESP32-C3, konektory a kabeláž. Potřebuju tam taky trochu prostoru na manipulaci, abych při každé úpravě nemusel lovit kabely pinzetou.
+
+Do volitelné horní lišty přijde 24GHz mmWave radar HLK-LD2410, anténou směrem do místnosti. Pomocí detekce přítomnosti v Home Assistantu bych chtěl probouzet displej, když někdo přijde k tabletu. Přidal jsem i vzduchové kanálky, honeycomb krytku a možnost osazení 40mm ventilátoru. Zatím chci zkusit pasivní chlazení a uvidím, jestli bude ventilátor vůbec potřeba.
+
+## Kompatibilita
+
+- **Tablet: Blackview Tab 7 Pro (10,1"), 241,3 × 160 × 8,9 mm.** Ne Tab 60 Pro ani univerzální držák na všechny desetipalcové tablety.
+- Rám: nominální šířka 251,3 mm, navržený s ohledem na Bambu Lab X1C. Ověř dostupnou plochu a podpory ve sliceru.
+- Krabice: 80 × 149 × 90 mm, včetně žeber 83 × 152 × 90 mm.
+- Aktuální revize: **V0.10 Alpha**.
+
+## Co mám vlastně vytisknout?
+
+Z každého řádku vyber jednu odpovídající variantu. Nemusíš tisknout všechno. V připraveném balíčku je 21 STL hlavních/pomocných dílů (včetně alternativních orientací tisku) a 21 testovacích STL. Společné díly jsou tam jen jednou.
+
+| Složka | Varianty |
+| --- | --- |
+| `STL/01_Wall_box` | M3 s mosaznými vložkami nebo společná krabice s pilotními otvory pro M3 závit v plastu / vruty |
+| `STL/02_Frame` | M3 s nízkou válcovou hlavou nebo vruty se zápustnou hlavou; čepy nebo magnety + kolíky, tisk nastojato či naležato |
+| `STL/03_Top_bar` | Čepy nebo magnety + dva kolíky, vždy ve variantě Standard a Radar |
+| `STL/04_Service_cover` | Pasivní honeycomb, aktivní s 40mm ventilátorem nebo plná (test usazení, bez větrání) |
+| `STL/05_Accessories` | Montážní šablona, držák XIAO a držák teplotního čidla |
+| `tests` | Magnety, polodrážka, šrouby, průchodky, horní lišty a vůle tabletu |
+
+**Příklad:** Pro M3 s mosaznými vložkami, lištu na čepy a pasivní větrání vyber krabici M3_brass_inserts, rám M3/Tenons, horní lištu Tenons/Standard (nebo Radar) a krytku Passive_honeycomb. Upright a Flat jsou dvě alternativy tisku, netiskni obě. Servisní krytka je na magnety i u horní lišty s čepy.
+
+## Rozměry a tisk
+
+| Součást | Nominální rozměr |
+| --- | --- |
+| Uchycení rámu | 6× M3 × 8 mm s nízkou válcovou hlavou DIN 7984, nebo vhodné zápustné vruty Ø3 mm |
+| Otvory krabice | Ø4,2 × 7 mm pro vložky, Ø2,5 × 12 mm pro závit M3 × 0,5 nebo vruty |
+| Magnety servisní krytky | 8× Ø6 × 1,96 mm (čtyři páry), kapsy Ø6,2 × 2,1 mm |
+| Magnety horní lišty | 4× Ø2,5 × 1 mm a dva kolíky Ø2,5 × 10 mm |
+| Čepy horní lišty | 2× 10 × 2,6 mm, nominální vůle 0,2 mm na stranu |
+| Vůle krytky | 0,25 mm na stranu; otočení o 180° při správné polaritě magnetů |
+| Větrání | Honeycomb 12 mm, přepážky 1,2 mm, 2× 35 × 3 mm přívod a 2× 30 × 3 mm odvod; bez filtru |
+| Ventilátor | 40 × 40 mm, rozteč otvorů 32 × 32 mm |
+
+Nejdřív vytiskni testy magnetů, polodrážky a uložení tabletu. Pro prototyp bych zkusil trysku 0,4 mm, vrstvu 0,2 mm a pět perimetrů. Ve sliceru zkontroluj podpory a stabilitu. STL jsou jednotlivé tiskové díly, ne sestava ve společných souřadnicích.
+
+Rám a servisní krytku používej společně z V0.10. Krabice je geometricky shodná s V0.8/V0.9. Starší revize jsou popsané v [historii změn](CHANGELOG.md), aby se ti nemotaly mezi aktuálními STL. Zdrojové CAD soubory ani STEP zatím nezveřejňuju.
+
+## Stav projektu
+
+Starší verzi rámu jsem už vytiskl a vyzkoušel s tabletem. Ve V0.10 jsem upravil výlisky v rozích, ostré hrany a konturu polodrážky. Celou poslední sestavu, skutečné tolerance, držení magnetů, pevnost, chlazení a podpory ještě musím ověřit v praxi. Pokud to někdo zkusí, budu rád za fotky a připomínky.
+
+**Stav nahrávání:** Dokumentace je online. Vyčištěný balíček STL je připravený zvlášť, binární modely a náhled zatím zbývá nahrát do repozitáře.
+
+**Bezpečnost:** Tištěná krabice je experimentální prototyp pro nízké napětí, nikoliv certifikovaná elektroinstalační krabice. Nepoužívej ji pro síťové napětí, trvalou instalaci ve zdi ani uzavřené Li-ion články. Před servisem odpoj napájení.
+
+## Licence
+
+TabWallDock by Tomket / Iron-panda666, 2026. Zveřejněné STL a vlastní dokumentace jsou pod licencí [CC BY-NC 4.0](LICENSE). Při sdílení uveď autora, odkaz na licenci a případné změny. Komerční využití vyžaduje samostatný souhlas autora. Názvy výrobců uvádím pouze kvůli kompatibilitě.
