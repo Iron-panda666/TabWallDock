@@ -68,6 +68,10 @@ The service cover uses magnets in every kit. Tenons/Magnets refers only to the t
 | Ventilation | 12 mm honeycomb, 1.2 mm webs, two 35 × 3 mm inlets and two 30 × 3 mm outlets; no filter |
 | Fan | 40 × 40 mm, hole pitch 32 × 32 mm |
 
+### Recommended wall box material
+
+PLA is fine for a fit-test prototype, but for a box housing power electronics I'd recommend a flame-retardant (FR) filament, preferably with a documented UL 94 V-0 rating at the relevant thickness and print conditions. I wouldn't use ordinary PLA for that purpose. A material rating alone does not make the printed enclosure certified or suitable for permanent in-wall installation.
+
 Start with the fit tests, especially the magnets, service-cover joint and tablet clearances. Try 0.4 mm nozzle, 0.2 mm layers and five perimeters for the prototype. Check supports and bed adhesion in the slicer; upright and flat versions are alternatives. The STL files are separate print parts, not an assembly in shared coordinates.
 
 Use the V0.10 frame and service cover together. The V0.8/V0.9 box geometry is unchanged. Earlier prototype revisions are described in the [changelog](CHANGELOG.md), not bundled as competing print files. Editable CAD and STEP files are not included.
