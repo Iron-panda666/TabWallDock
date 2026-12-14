@@ -25,20 +25,35 @@ Do volitelné horní lišty přijde 24GHz mmWave radar HLK-LD2410, anténou smě
 - Krabice: 80 × 149 × 90 mm, včetně žeber 83 × 152 × 90 mm.
 - Aktuální revize: **V0.10 Alpha**.
 
-## Co mám vlastně vytisknout?
+## Kterou sadu mám vytisknout?
 
-Z každého řádku vyber jednu odpovídající variantu. Nemusíš tisknout všechno. V připraveném balíčku je 21 STL hlavních/pomocných dílů (včetně alternativních orientací tisku) a 21 testovacích STL. Společné díly jsou tam jen jednou.
+Vyber si **jednu z 12 kompletních sad**. Každá obsahuje krabici, rám nastojato, horní lištu a pasivní honeycomb krytku. U lišty na magnety jsou navíc dva samostatné kolíky. Už žádné pátrání, co k čemu patří. :D
 
-| Složka | Varianty |
-| --- | --- |
-| `STL/01_Wall_box` | M3 s mosaznými vložkami nebo společná krabice s pilotními otvory pro M3 závit v plastu / vruty |
-| `STL/02_Frame` | M3 s nízkou válcovou hlavou nebo vruty se zápustnou hlavou; čepy nebo magnety + kolíky, tisk nastojato či naležato |
-| `STL/03_Top_bar` | Čepy nebo magnety + dva kolíky, vždy ve variantě Standard a Radar |
-| `STL/04_Service_cover` | Pasivní honeycomb, aktivní s 40mm ventilátorem nebo plná (test usazení, bez větrání) |
-| `STL/05_Accessories` | Montážní šablona, držák XIAO a držák teplotního čidla |
-| `tests` | Magnety, polodrážka, šrouby, průchodky, horní lišty a vůle tabletu |
+| Krabice / uchycení | Spoj horní lišty | Horní lišta | Složka sady |
+| --- | --- | --- | --- |
+| M3 mosazné vložky | Čepy | Standard | `01_M3_Brass_Inserts/Tenons/Standard` |
+| M3 mosazné vložky | Čepy | Radar | `01_M3_Brass_Inserts/Tenons/Radar` |
+| M3 mosazné vložky | Magnety + kolíky | Standard | `01_M3_Brass_Inserts/Magnets/Standard` |
+| M3 mosazné vložky | Magnety + kolíky | Radar | `01_M3_Brass_Inserts/Magnets/Radar` |
+| M3 závit v plastu | Čepy | Standard | `02_M3_Plastic_Thread/Tenons/Standard` |
+| M3 závit v plastu | Čepy | Radar | `02_M3_Plastic_Thread/Tenons/Radar` |
+| M3 závit v plastu | Magnety + kolíky | Standard | `02_M3_Plastic_Thread/Magnets/Standard` |
+| M3 závit v plastu | Magnety + kolíky | Radar | `02_M3_Plastic_Thread/Magnets/Radar` |
+| Vruty | Čepy | Standard | `03_Self_Tapping_Screws/Tenons/Standard` |
+| Vruty | Čepy | Radar | `03_Self_Tapping_Screws/Tenons/Radar` |
+| Vruty | Magnety + kolíky | Standard | `03_Self_Tapping_Screws/Magnets/Standard` |
+| Vruty | Magnety + kolíky | Radar | `03_Self_Tapping_Screws/Magnets/Radar` |
 
-**Příklad:** Pro M3 s mosaznými vložkami, lištu na čepy a pasivní větrání vyber krabici M3_brass_inserts, rám M3/Tenons, horní lištu Tenons/Standard (nebo Radar) a krytku Passive_honeycomb. Upright a Flat jsou dvě alternativy tisku, netiskni obě. Servisní krytka je na magnety i u horní lišty s čepy.
+**Příklad:** Pro mosazné vložky, čepy a radar stačí složka `01_M3_Brass_Inserts/Tenons/Radar`. Importuj STL jako samostatné objekty a rozlož je na potřebný počet podložek. Sada není předem připravená tisková podložka.
+
+### Volitelné díly a testy
+
+- `04_Optional_Parts/Flat_Frame_Alternatives`: odpovídající rám naležato místo rámu nastojato, netiskni oba.
+- `04_Optional_Parts/Active_Fan_Cover` nebo `Solid_Cover`: náhrada pasivní krytky. Plná krytka je pro test usazení, ne větrání.
+- `04_Optional_Parts/Accessories`: montážní šablona, držák XIAO a držák teplotního čidla.
+- `05_Test_Prints`: testy magnetů, polodrážky, šroubů, průchodek, horní lišty a vůlí tabletu.
+
+Servisní krytka je na magnety ve všech sadách. Volba Tenons/Magnets se týká pouze horní lišty. M3 závit v plastu a vruty sdílejí geometrii krabice, ale mají jiné zahloubení hlav v rámu. Opakování STL je záměrné. Geometrie V0.10 zůstala beze změny.
 
 ## Rozměry a tisk
 
@@ -61,7 +76,7 @@ Rám a servisní krytku používej společně z V0.10. Krabice je geometricky sh
 
 Starší verzi rámu jsem už vytiskl a vyzkoušel s tabletem. Ve V0.10 jsem upravil výlisky v rozích, ostré hrany a konturu polodrážky. Celou poslední sestavu, skutečné tolerance, držení magnetů, pevnost, chlazení a podpory ještě musím ověřit v praxi. Pokud to někdo zkusí, budu rád za fotky a připomínky.
 
-**Stav nahrávání:** Dokumentace je online. Vyčištěný balíček STL je připravený zvlášť, binární modely a náhled zatím zbývá nahrát do repozitáře.
+**Stav nahrávání:** Balíček 12 kompletních sad je připravený. STL a náhled zatím nejsou v repozitáři; výše uvedené cesty odpovídají připravenému ZIPu.
 
 **Bezpečnost:** Tištěná krabice je experimentální prototyp pro nízké napětí, nikoliv certifikovaná elektroinstalační krabice. Nepoužívej ji pro síťové napětí, trvalou instalaci ve zdi ani uzavřené Li-ion články. Před servisem odpoj napájení.
 
