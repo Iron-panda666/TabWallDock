@@ -23,13 +23,15 @@ Do volitelné horní lišty přijde 24GHz mmWave radar HLK-LD2410, anténou smě
 ## Kompatibilita
 
 - **Tablet: Blackview Tab 7 Pro (10,1"), 241,3 × 160 × 8,9 mm.** Ne Tab 60 Pro ani univerzální držák na všechny desetipalcové tablety.
-- Rám: nominální šířka 251,3 mm, navržený s ohledem na Bambu Lab X1C. Ověř dostupnou plochu a podpory ve sliceru.
+- Rám má nominální šířku 251,3 mm. Navrhoval jsem ho s ohledem na Bambu Lab X1C.
 - Krabice: 80 × 149 × 90 mm, včetně žeber 83 × 152 × 90 mm.
 - Aktuální revize: **V0.10 Alpha**.
 
 ## Kterou sadu mám vytisknout?
 
 Vyber si jednu z 12 sestav. Každá složka obsahuje odpovídající rám nastojato, krabici, horní lištu a pasivní honeycomb krytku (u magnetické lišty navíc dva kolíky). Odkaz pod obrázkem otevře složku příslušné sestavy. STL importuj jako samostatné objekty a rozlož je na potřebný počet podložek. Náhledy jsou ze skutečných STL, nikoliv ze sliceru Bambu Studio.
+
+Rám jsem tiskl **na výšku s podporami**. Právě tuhle orientaci najdeš ve všech 12 sadách. Pokud ho chceš tisknout **naležato**, stačí rám ze sady vyměnit za [odpovídající variantu naležato](04_Optional_Parts/Flat_Frame_Alternatives). U ostatních dílů jsem s tiskem naležato počítal už při návrhu.
 
 ### 01. M3 mosazné vložky / Čepy / Standard
 
@@ -129,7 +131,7 @@ Servisní krytka je na magnety **ve všech sadách**. Volba Tenons/Magnets se t�
 
 Na zkoušku rozměrů stačí PLA. Pro krabici s napájecí elektronikou doporučuju samozhášivý filament s doloženou klasifikací UL 94 V-0 při odpovídající tloušťce a podmínkách tisku. Tato klasifikace neznamená certifikaci vytištěné krabice ani vhodnost pro trvalou instalaci ve zdi.
 
-Nejdřív vytiskni testy magnetů, polodrážky a uložení tabletu. Pro prototyp bych zkusil trysku 0,4 mm, vrstvu 0,2 mm a pět perimetrů. Ve sliceru zkontroluj podpory a stabilitu. STL jsou jednotlivé tiskové díly, ne sestava ve společných souřadnicích.
+Nejdřív vytiskni testy magnetů, polodrážky a uložení tabletu. Pro prototyp bych zkusil trysku 0,4 mm, vrstvu 0,2 mm a pět perimetrů. STL jsou jednotlivé tiskové díly, ne sestava ve společných souřadnicích.
 
 Rám a servisní krytku používej společně z V0.10. Krabice je geometricky shodná s V0.8/V0.9. Starší revize jsou popsané v [historii změn](CHANGELOG.md), aby se ti nemotaly mezi aktuálními STL. Zdrojové CAD soubory ani STEP zatím nezveřejňuju.
 

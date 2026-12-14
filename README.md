@@ -23,13 +23,15 @@ The optional radar top bar houses an HLK-LD2410 24 GHz mmWave presence sensor, w
 ## Compatibility
 
 - **Tablet: Blackview Tab 7 Pro (10.1-inch), 241.3 × 160 × 8.9 mm.** Not the Tab 60 Pro, and not a universal 10-inch holder.
-- Frame: nominal width 251.3 mm; designed with the Bambu Lab X1C in mind (check usable build area and supports).
+- The frame is 251.3 mm wide (nominal). I designed it with the Bambu Lab X1C in mind.
 - Recessed box: 80 × 149 × 90 mm, or 83 × 152 × 90 mm including ribs.
 - Current design: **V0.10 Alpha**.
 
 ## Which kit do I print?
 
 Choose one of the 12 kits below. Each folder contains a matching upright frame, wall box, top bar and passive honeycomb cover (plus two locating pins for magnetic top bars). Click the link below a preview to open the corresponding kit folder. Import the STLs as separate objects and arrange them across print plates as needed. These are renders of the actual STL files, not Bambu Studio slicer screenshots.
+
+I printed the frame **upright with supports**. That’s how it’s oriented in all 12 kits. If you’d rather **print it flat**, swap the frame in your kit for the [matching flat version](04_Optional_Parts/Flat_Frame_Alternatives). I designed the other parts with flat printing in mind.
 
 ### 01. M3 brass inserts / Tenons / Standard
 
@@ -129,7 +131,7 @@ The service cover is magnetic in **every** kit. The Tenons/Magnets choice refers
 
 PLA is fine for a fit-test prototype, but for a box housing power electronics I recommend a flame-retardant filament with a documented UL 94 V-0 classification at the relevant thickness and print conditions. This does not certify the printed enclosure or make it suitable for permanent in-wall installation.
 
-Start with the fit tests, especially the magnets, service-cover joint and tablet clearances. Try 0.4 mm nozzle, 0.2 mm layers and five perimeters for the prototype. Check supports and bed adhesion in the slicer; upright and flat versions are alternatives. The STL files are separate print parts, not an assembly in shared coordinates.
+Start with the fit tests, especially the magnets, service-cover joint and tablet clearances. Try 0.4 mm nozzle, 0.2 mm layers and five perimeters for the prototype. The STL files are separate print parts, not an assembly in shared coordinates.
 
 Use the V0.10 frame and service cover together. The V0.8/V0.9 box geometry is unchanged. Earlier prototype revisions are described in the [changelog](CHANGELOG.md), not bundled as competing print files. Editable CAD and STEP files are not included.
 
